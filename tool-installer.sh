@@ -3,7 +3,8 @@
 # =============================================================================
 #  Automated Cybersecurity Toolbox Installer
 #  Targets: Debian / Ubuntu / Kali
-#  Version: Professional Edition
+#  Version: 1.0 (inital version)
+#  Author - Ashish (ashiii27)
 # =============================================================================
 
 set -Eeuo pipefail
